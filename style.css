@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 5%;
+    width: 100%;
+    background-color: rgb(67, 65, 65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+#nav h4{
+    color: aliceblue;
+    font-weight: 400;
+}
+#center{
+    height: 80%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_large.jpg);
+    color: rgb(241, 241, 241);
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+}
+#center h1{
+    font-size: 50px;
+    font-weight: 600;
+}
+#center h5{
+    font-size: 30px;
+    font-weight: 600;
+}
+#links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+#links button{
+    background-color: #0752d4;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 30px;
+    border: none;
+    font-size: 20px;
+    font-weight:500;
+}
